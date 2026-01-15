@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baitap1</title>
+    <style>
+        .container {
+            display: grid;
+            /* Bật chế độ lưới */
+            grid-template-areas: "head head head" "navi navi navi" "side main main" "foot foot foot";
+            gap: 10px;
+            height: 100vh;
+        }
+        
+        .header {
+            grid-area: head;
+            image-rendering: auto;
+            margin: auto;
+        }
+        
+        .navigation {
+            grid-area: navi;
+            margin: auto;
+        }
+        
+        .aside {
+            grid-area: side;
+            image-rendering: auto;
+            img {
+                width: 55%;
+                height: 250px;
+                object-fit: cover;
+                border: 1px solid #000;
+                margin-bottom: 10px;
+            }
+        }
+        /* Trang trí cho toàn bộ Section */
+        
+        .section {
+            padding: 20px;
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+        
+        .section h2 {
+            color: #003366;
+            margin-bottom: 20px;
+        }
+        /* Bố cục của từng dòng trong Form */
+        
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            /* Nhãn nằm trên, ô input nằm dưới */
+        }
+        
+        .form-group label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-align: left;
+        }
+        /* Trang trí ô Input và Select */
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            /* Bo góc */
+            width: 100%;
+            box-sizing: border-box;
+            /* Giúp padding không làm tràn chiều rộng */
+        }
+        /* Riêng phần Radio (Ca học) cho nằm ngang */
+        
+        .form-group.row {
+            flex-direction: row;
+            align-items: center;
+        }
+        
+        .radio-group {
+            margin-left: 20px;
+        }
+        
+        .radio-group input {
+            margin-right: 5px;
+        }
+        
+        .radio-group label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+        /* Nút bấm */
+        
+        .btn-submit {
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .btn-submit:hover {
+            background-color: #0055aa;
+        }
+        
+        .footer {
+            img {
+                width: 100%;
+                height: 100px;
+                object-fit: cover;
+                border: 1px solid #000;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="style.css"></a>
+    <div class="container">
+        <!-- HEADER-->
+        <header class="header">
+            <img src="../img/logoiuhngang.png" alt="logoiuh"></a>
+            <hr>
+        </header>
+        <!-- THANH DIEU HUONG-->
+        <navigation class="navigation">
+            <h2> CHÀO MỪNG BẠN ĐẾN ĐẠI HỌC CÔNG NGHIỆP HỒ CHÍ MINH </h2>
+        </navigation>
+        <!-- MUC LUC CANH TRAI-->
+        <aside class="aside">
+            <img src="../img/anhbia1.PNG">
+
+            <p>Giới thiệu về IUH</p>
+            <img src="../img/bia2_cốvatchat.PNG">
+
+            <p>Cơ sở vật chất của IUH</p>
+        </aside>
+        <!-- NOI DUNG CHINH-->
+        <section class="section">
+            <h2>Đăng ký học Tin học A</h2>
+            <form action="#">
+                <div class="form-group">
+                    <label for="fullname">Họ và tên:</label>
+                    <input type="text" id="fullname" name="fullname">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Số điện thoại:</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Giới tính:</label>
+                    <select id="gender" name="gender">
+                        <option value="nam">Nam</option>
+                        <option value="nu">Nữ</option>
+                    </select>
+                </div>
+
+                <div class="form-group row">
+                    <label>Ca học:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="sang" name="ca" value="sang">
+                        <label for="sang">Sáng</label>
+                        <input type="radio" id="chieu" name="ca" value="chieu">
+                        <label for="chieu">Chiều</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Đăng ký</button>
+            </form>
+        </section>
+        <!--FOOTER-->
+        <footer class="footer">
+            <img src="../img/footer.png">
+        </footer>
+    </div>
+
+</body>
+
+</html>
